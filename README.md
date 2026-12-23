@@ -20,5 +20,10 @@ Lab 2,3: Microsoft Excel
 
 Lab 4,5,6,7,8: Snap Programming
 
+## Tools Used
+
+- Microsoft Word
+- Microsoft Excel
+- Snap!
 
 
