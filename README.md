@@ -12,4 +12,13 @@ Teacher: Ms. Aqsa Ilyas
 
 Semester: 1
 
+## Lab Tasks
+
+Lab 1: Microsoft Word
+
+Lab 2,3: Microsoft Excel
+
+Lab 4,5,6,7,8: Snap Programming
+
+
 
