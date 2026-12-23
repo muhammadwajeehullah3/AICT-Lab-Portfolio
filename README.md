@@ -12,6 +12,8 @@ Teacher: Ms. Aqsa Ilyas
 
 Semester: 1
 
+Course: Applications of Information and Communication Technology
+
 ## Lab Tasks
 
 Lab 1: Microsoft Word
